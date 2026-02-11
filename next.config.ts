@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  turbopack: {
+    // absolute path to project root to avoid workspace inference issues
+    root: "C:/Users/himkn/OneDrive/Desktop/portfolio/braide-portfolio",
+  },
 };
 
 export default nextConfig;
