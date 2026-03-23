@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Github, Linkedin, Mail, Instagram } from "lucide-react";
+import { Github, Linkedin, Instagram } from "lucide-react";
 
 export default function Contact() {
   return (
@@ -24,7 +24,7 @@ export default function Contact() {
         className="bg-neutral-900 border border-neutral-800 rounded-lg p-8 mb-8"
       >
         <p className="text-gray-300 mb-6 max-w-2xl">
-          I'm always open to new opportunities and collaborations. Whether you have a project in mind, 
+          I&apos;m always open to new opportunities and collaborations. Whether you have a project in mind, 
           want to discuss tech, or just want to say hello—feel free to reach out!
         </p>
         
